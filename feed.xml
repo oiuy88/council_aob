@@ -7,7 +7,7 @@
     <language>en</language>
     <generator>GitHub Actions — Council AOB RSS</generator>
     <ns0:link rel="self" type="application/rss+xml" href="https://oiuy88.github.io/council_aob/feed.xml" />
-    <lastBuildDate>Fri, 04 Dec 2026 07:23:49 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 16:14:34 +0000</lastBuildDate>
     <item>
       <guid isPermaLink="false">ST-15409-2026-REV-1_EN</guid>
       <link>https://data.consilium.europa.eu/doc/document/ST-15409-2026-REV-1/en/pdf</link>
@@ -125,20 +125,6 @@
       <link>https://data.consilium.europa.eu/doc/document/ST-15409-2026-INIT/en/pdf</link>
       <title>ST 15409 2026 INIT</title>
       <description>AOB for the meeting of EPSCO (Health) of 8 December 2026: Presidency events - Information from the Presidency</description>
-      <ns0:updated>2026-12-01T00:00:00+01:00</ns0:updated>
-    </item>
-    <item>
-      <guid isPermaLink="false">ST-15842-2026-INIT_EN</guid>
-      <title>ST 15842 2026 INIT</title>
-      <description>AOB for the meeting of the Justice and Home Affairs Council of 3 and 4 December 2026: Investments in West-Africa related to the fight against drugs and organised crime - Information from the Netherlands</description>
-      <ns0:updated>2026-12-01T00:00:00+01:00</ns0:updated>
-      <ns0:content>AOB for the meeting of the Justice and Home Affairs Council of 3 and 4 December 2026: Investments in West-Africa related to the fight against drugs and organised crime - Information from the Netherlands&lt;hr/&gt;The content of this document is not accessible. Nevertheless, a request for access can be sent to the &lt;a href="https://www.consilium.europa.eu/en/documents/public-register/request-document/"&gt;Access to documents &lt;/a&gt; department.</ns0:content>
-    </item>
-    <item>
-      <guid isPermaLink="false">ST-16031-2026-INIT_EN</guid>
-      <link>https://data.consilium.europa.eu/doc/document/ST-16031-2026-INIT/en/pdf</link>
-      <title>ST 16031 2026 INIT</title>
-      <description>AOB for the meeting of the Competitiveness Council of 03 December 2026: Biotech Act II: Unlocking the full potential of biotechnology for Europe’s Competitiveness and Resilience - Information from Denmark, the Czech Republic, Estonia, Finland and Latvia</description>
       <ns0:updated>2026-12-01T00:00:00+01:00</ns0:updated>
     </item>
   </channel>
