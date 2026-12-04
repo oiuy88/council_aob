@@ -7,7 +7,7 @@
     <language>en</language>
     <generator>GitHub Actions — Council AOB RSS</generator>
     <ns0:link rel="self" type="application/rss+xml" href="https://oiuy88.github.io/council_aob/feed.xml" />
-    <lastBuildDate>Fri, 04 Dec 2026 16:14:34 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 23:18:07 +0000</lastBuildDate>
     <item>
       <guid isPermaLink="false">ST-15409-2026-REV-1_EN</guid>
       <link>https://data.consilium.europa.eu/doc/document/ST-15409-2026-REV-1/en/pdf</link>
@@ -119,13 +119,6 @@
       <title>ST 16743 2026 INIT</title>
       <description>AOB for the meeting of EPSCO (Health) of 8 December 2026: The need for ambitious and encompassing tobacco and nicotine control legislation - Information from Belgium, Denmark, Finland, France, Hungary, Latvia, the Netherlands, Slovenia and Spain</description>
       <ns0:updated>2026-12-02T00:00:00+01:00</ns0:updated>
-    </item>
-    <item>
-      <guid isPermaLink="false">ST-15409-2026-INIT_EN</guid>
-      <link>https://data.consilium.europa.eu/doc/document/ST-15409-2026-INIT/en/pdf</link>
-      <title>ST 15409 2026 INIT</title>
-      <description>AOB for the meeting of EPSCO (Health) of 8 December 2026: Presidency events - Information from the Presidency</description>
-      <ns0:updated>2026-12-01T00:00:00+01:00</ns0:updated>
     </item>
   </channel>
 </rss>
