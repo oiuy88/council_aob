@@ -7,12 +7,26 @@
     <language>en</language>
     <generator>GitHub Actions — Council AOB RSS</generator>
     <ns0:link rel="self" type="application/rss+xml" href="https://oiuy88.github.io/council_aob/feed.xml" />
-    <lastBuildDate>Thu, 10 Dec 2026 09:11:22 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 02:37:55 +0000</lastBuildDate>
     <item>
       <guid isPermaLink="false">ST-16311-2026-INIT_EN</guid>
       <link>https://data.consilium.europa.eu/doc/document/ST-16311-2026-INIT/en/pdf</link>
       <title>ST 16311 2026 INIT</title>
       <description>AOB for the meeting of the Economic and Financial Affairs Council of 11 December 2026: Current financial services legislative proposals - Information from the Presidency</description>
+      <ns0:updated>2026-12-10T00:00:00+01:00</ns0:updated>
+    </item>
+    <item>
+      <guid isPermaLink="false">ST-16595-2026-INIT_EN</guid>
+      <title>ST 16595 2026 INIT</title>
+      <description>Working Party on Fisheries Policy of 30 November 2026 I. Mediterranean FOs II. Main TACs III. 138th OECD COFI IV. EMFAF Regulation V. SIOFA Transposition VI. EU-Norway Reporting of Vessels VII. AOB</description>
+      <ns0:updated>2026-12-10T00:00:00+01:00</ns0:updated>
+      <ns0:content>Working Party on Fisheries Policy of 30 November 2026 I. Mediterranean FOs II. Main TACs III. 138th OECD COFI IV. EMFAF Regulation V. SIOFA Transposition VI. EU-Norway Reporting of Vessels VII. AOB&lt;hr/&gt;The content of this document is not accessible. Nevertheless, a request for access can be sent to the &lt;a href="https://www.consilium.europa.eu/en/documents/public-register/request-document/"&gt;Access to documents &lt;/a&gt; department.</ns0:content>
+    </item>
+    <item>
+      <guid isPermaLink="false">ST-16993-2026-REV-1_EN</guid>
+      <link>https://data.consilium.europa.eu/doc/document/ST-16993-2026-REV-1/en/pdf</link>
+      <title>ST 16993 2026 REV 1</title>
+      <description>AOB for the meeting of the Council (Environment) on 11 December 2026 Strengthening the enforcement of rules on transboundary shipments of waste - Information from the Czech Republic, Croatia and France</description>
       <ns0:updated>2026-12-10T00:00:00+01:00</ns0:updated>
     </item>
     <item>
@@ -70,34 +84,6 @@
       <title>ST 17053 2026 INIT</title>
       <description>AOB for the meeting of the Council (Environment) on 11 December 2026 To take action on the PFAS restriction - Information from Denmark, France, Luxembourg, the Netherlands and Sweden</description>
       <ns0:updated>2026-12-09T00:00:00+01:00</ns0:updated>
-    </item>
-    <item>
-      <guid isPermaLink="false">ST-16666-2026-INIT_EN</guid>
-      <link>https://data.consilium.europa.eu/doc/document/ST-16666-2026-INIT/en/pdf</link>
-      <title>ST 16666 2026 INIT</title>
-      <description>AOB for the meeting of the Transport, Telecommunications and Energy Council on 10 December 2026 Ukraine Recovery Conference 2027 (URC 2027; 28.-29.01.2027, Tallinn, Estonia) and urgent winter assistance to Ukraine - Information from Estonia</description>
-      <ns0:updated>2026-12-08T00:00:00+01:00</ns0:updated>
-    </item>
-    <item>
-      <guid isPermaLink="false">ST-16753-2026-INIT_EN</guid>
-      <link>https://data.consilium.europa.eu/doc/document/ST-16753-2026-INIT/en/pdf</link>
-      <title>ST 16753 2026 INIT</title>
-      <description>AOB item for the meeting of the “Agriculture and Fisheries” Council on 14-15 December 2026: Difficulties in the EU pigmeat sector and the need for exceptional support - Information from Slovakia, supported by Austria, Belgium, Bulgaria, Czechia, Croatia, Estonia, Hungary, Latvia, Poland, Romania and Slovenia</description>
-      <ns0:updated>2026-12-08T00:00:00+01:00</ns0:updated>
-    </item>
-    <item>
-      <guid isPermaLink="false">ST-16993-2026-INIT_EN</guid>
-      <link>https://data.consilium.europa.eu/doc/document/ST-16993-2026-INIT/en/pdf</link>
-      <title>ST 16993 2026 INIT</title>
-      <description>AOB for the meeting of the Council (Environment) on 11 December 2026 Strengthening the enforcement of rules on transboundary shipments of waste - Information from the Czech Republic and Croatia</description>
-      <ns0:updated>2026-12-08T00:00:00+01:00</ns0:updated>
-    </item>
-    <item>
-      <guid isPermaLink="false">ST-16994-2026-INIT_EN</guid>
-      <link>https://data.consilium.europa.eu/doc/document/ST-16994-2026-INIT/en/pdf</link>
-      <title>ST 16994 2026 INIT</title>
-      <description>AOB for the meeting of the Council (Environment) on 11 December 2026 Joint Belgian-Chilean candidacy for hosting the BBNJ Secretariat - Information from Belgium</description>
-      <ns0:updated>2026-12-08T00:00:00+01:00</ns0:updated>
     </item>
   </channel>
 </rss>
