@@ -7,34 +7,6 @@
     <language>en</language>
     <generator>GitHub Actions — Council AOB RSS</generator>
     <ns0:link rel="self" type="application/rss+xml" href="https://oiuy88.github.io/council_aob/feed.xml" />
-    <lastBuildDate>Thu, 17 Dec 2026 00:59:19 +0000</lastBuildDate>
-    <item>
-      <guid isPermaLink="false">ST-16354-2026-INIT_EN</guid>
-      <link>https://data.consilium.europa.eu/doc/document/ST-16354-2026-INIT/en/pdf</link>
-      <title>ST 16354 2026 INIT</title>
-      <description>AOB item for the meeting of the General Affairs Council on 15 December 2026 Omnibus simplification packages: progress report - Information from the Presidency</description>
-      <ns0:updated>2026-12-11T00:00:00+01:00</ns0:updated>
-    </item>
-    <item>
-      <guid isPermaLink="false">ST-17051-2026-INIT_EN</guid>
-      <link>https://data.consilium.europa.eu/doc/document/ST-17051-2026-INIT/en/pdf</link>
-      <title>ST 17051 2026 INIT</title>
-      <description>AOB for the meeting of the Agriculture and Fisheries Council of 14 December 2026 Accelerating and reinforcing research and innovation for fisheries - Information from the Netherlands, Belgium, Bulgaria, Estonia, Finland, Germany, Portugal and Spain, supported by France</description>
-      <ns0:updated>2026-12-11T00:00:00+01:00</ns0:updated>
-    </item>
-    <item>
-      <guid isPermaLink="false">ST-17051-2026-REV-1_EN</guid>
-      <link>https://data.consilium.europa.eu/doc/document/ST-17051-2026-REV-1/en/pdf</link>
-      <title>ST 17051 2026 REV 1</title>
-      <description>AOB for the meeting of the Agriculture and Fisheries Council of 14 December 2026 Accelerating and reinforcing research and innovation for fisheries - Information from the Netherlands, Belgium, Bulgaria, Estonia, Finland, France, Germany, Portugal and Spain</description>
-      <ns0:updated>2026-12-11T00:00:00+01:00</ns0:updated>
-    </item>
-    <item>
-      <guid isPermaLink="false">ST-17117-2026-INIT_EN</guid>
-      <link>https://data.consilium.europa.eu/doc/document/ST-17117-2026-INIT/en/pdf</link>
-      <title>ST 17117 2026 INIT</title>
-      <description>AOB for the meeting of the Council (Environment) on 11 December 2026 A robust framework for recycled plastics from third countries: call for a swift implementation of the Article 7(10) of the PPWR - Information from France</description>
-      <ns0:updated>2026-12-11T00:00:00+01:00</ns0:updated>
-    </item>
+    <lastBuildDate>Thu, 17 Dec 2026 07:02:34 +0000</lastBuildDate>
   </channel>
 </rss>
